@@ -1,0 +1,4 @@
+:HL["/_next/static/chunks/0evqj4x9erg99.css","style"]
+:HL["/fonts/thmanyahserifdisplay-Bold.woff","font",{"crossOrigin":"","type":"font/woff"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"8RN8xdulImhUuiPD87kky","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
