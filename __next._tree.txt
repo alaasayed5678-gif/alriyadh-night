@@ -1,0 +1,4 @@
+:HL["/alriyadh-night/_next/static/chunks/0evqj4x9erg99.css","style"]
+:HL["/alriyadh-night/fonts/thmanyahserifdisplay-Bold.woff","font",{"crossOrigin":"","type":"font/woff"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"w6B4hfAbSb7S95ooTkWGF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
